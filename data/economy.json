@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T23:21:37+00:00",
+  "updated_at": "2026-12-03T12:32:55+00:00",
   "source": "Official BLS Public Data API and U.S. Treasury Fiscal Data API",
   "sources": {
     "BLS": "https://www.bls.gov/developers/termsOfService.htm",
@@ -303,14 +303,6 @@
       "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny",
       "note": "This is the total public debt outstanding, not market bond yields or the federal deficit.",
       "observations": [
-        {
-          "date": "2026-07-21",
-          "value": 39660369665133.47
-        },
-        {
-          "date": "2026-07-22",
-          "value": 39635799057233.84
-        },
         {
           "date": "2026-07-23",
           "value": 39676938407949.77
@@ -662,6 +654,14 @@
         {
           "date": "2026-11-27",
           "value": 40822875319521.59
+        },
+        {
+          "date": "2026-11-30",
+          "value": 40906043927527.08
+        },
+        {
+          "date": "2026-12-01",
+          "value": 40849591170710.37
         }
       ]
     }
